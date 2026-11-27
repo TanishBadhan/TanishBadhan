@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm a Diploma in Electronics Engineering graduate with a growing interest in software engineering, computer science, and artificial intelligence.
+I'm Electronics Engineering graduate with a growing interest in software engineering, computer science, and artificial intelligence.
 
 I enjoy understanding how things work beneath the surface—from writing programs and working with databases to learning how operating systems and networks support the software we use. I prefer hands-on learning, experimenting with code, and working through problems to understand the reasoning behind a solution.
 
